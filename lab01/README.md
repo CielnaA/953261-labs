@@ -18,8 +18,10 @@ Then open <http://localhost:3000> and <http://localhost:3000/api/me>.
 
 ## What I learned today
 
-_Write 2–3 sentences in your own words: what happens between typing a URL and seeing the page?_
+When I type a URL in the browser, it sends an HTTP request to the Node.js server running on port 3000. The server checks the request method and path (req.method and req.url) and sends back a matching HTTP status code, headers, and body—such as HTML for /, JSON for /api/me, or a 404 HTML page for unknown paths. The browser then receives that response and renders it on screen.
 
 ## AI-use statement
 
 _Did you use an AI tool in this lab? If yes, which one and for what (e.g., "ChatGPT to explain a Git error message"). If no, write "No AI tools used."_
+
+ChatGPT to explain the api code
