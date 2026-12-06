@@ -2,9 +2,9 @@
 
 | | |
 |---|---|
-| **Name** | _your full name_ |
-| **Nickname** | _your nickname_ |
-| **Student ID** | _6xxxxxxxx_ |
+| **Name** | Sirimongkolkim Wannasrithanakul|
+| **Nickname** | Chae |
+| **Student ID** | 692115040 |
 | **Section** | 701 |
 
 ## How to run
@@ -26,8 +26,8 @@ _Add a screenshot of your page with the weather line: save it as `screenshot.png
 
 ## What I learned today
 
-_Write 2–3 sentences in your own words: why does `fetch` need `await` twice? What does your page show while it waits, and when it fails?_
-
+w while it waits, and when it fails?__Write 2–3 sentences in your own words: why does `fetch` need `await` twice? What does your page sho
+The first await waits for the response, another waits for JSON data.While waiting, the page shows "Loading menu..." If the request fails, the page shows the error message
 ## AI-use statement
 
-_Did you use an AI tool in this lab? If yes, which one and for what. If no, write "No AI tools used."_
+ChatGPT help me with coding part and help me when I stuck in GIT part.

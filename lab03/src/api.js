@@ -36,7 +36,7 @@ export async function getPageData(base = "") {
   // TODO Task 4
   const [shop, menu] = await Promise.all([
     getJSON(`${base}/api/shop`),
-    getMenu(base)
+    getMenu(base),
   ]);
 
   return { shop, menu };
@@ -50,4 +50,11 @@ export const WEATHER_URL =
 
 export async function getWeather() {
   // TODO Task 8
+  const data = await getJSON(WEATHER_URL);
+
+  return {
+    temperature: data.current.temperature_2m,
+    humidity: data.current.relative_humidity_2m,
+    time: data.current.time,
+  };
 }
